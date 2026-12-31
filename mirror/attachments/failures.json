@@ -1,0 +1,72 @@
+[
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/releases/353433787/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json",
+      "upstream-releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/releases/353631067/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json",
+      "upstream-releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/releases/353867411/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json",
+      "upstream-releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/475905977",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json",
+      "upstream-releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476416808",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json",
+      "upstream-releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476416809",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json",
+      "upstream-releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476811137",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json",
+      "upstream-releases.json"
+    ],
+    "attempts": 1
+  }
+]

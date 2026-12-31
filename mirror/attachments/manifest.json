@@ -1,0 +1,376 @@
+{
+  "generated_at": "2026-12-31T19:49:04.085711+00:00",
+  "source_files_scanned": 125,
+  "urls_total": 1604,
+  "candidate_attachments": 19,
+  "downloaded_or_cached": 12,
+  "failed": 7,
+  "bytes": 8043399,
+  "attachments": [
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/353433787/assets",
+      "url_sha1_16": "d6ed5171c4d055ec",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/d6ed5171c4d055ec-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:49:00.861976+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/353631067/assets",
+      "url_sha1_16": "be5f414a1fffaccf",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/be5f414a1fffaccf-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:49:00.863173+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/353867411/assets",
+      "url_sha1_16": "c80bb6be9c8c3136",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/c80bb6be9c8c3136-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:49:00.863870+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/475905977",
+      "url_sha1_16": "e21f9f3d32777a15",
+      "classification": "github-release-asset-api",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/e21f9f3d32777a15-475905977",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:49:00.869792+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/475905978",
+      "url_sha1_16": "eb787960fc6c0c6f",
+      "classification": "github-release-asset-api",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/eb787960fc6c0c6f-475905978",
+      "bytes": 87,
+      "sha256": "64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:00.872324+00:00",
+      "error": null
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476416808",
+      "url_sha1_16": "26cba57ab9ebc021",
+      "classification": "github-release-asset-api",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/26cba57ab9ebc021-476416808",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:49:00.874831+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476416809",
+      "url_sha1_16": "19c89026854533ce",
+      "classification": "github-release-asset-api",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/19c89026854533ce-476416809",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:49:01.431144+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476811136",
+      "url_sha1_16": "5923e2dc0316d206",
+      "classification": "github-release-asset-api",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/5923e2dc0316d206-476811136",
+      "bytes": 87,
+      "sha256": "5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:01.442531+00:00",
+      "error": null
+    },
+    {
+      "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476811137",
+      "url_sha1_16": "1ee0c27915830133",
+      "classification": "github-release-asset-api",
+      "sources": [
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/1ee0c27915830133-476811137",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:49:01.448185+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/blob/main/Resources/ModuleVoice/MODULE-REPORT.md",
+      "url_sha1_16": "651ef6247ab0c826",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0003-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/651ef6247ab0c826-MODULE-REPORT.md",
+      "bytes": 234303,
+      "sha256": "8fd57154873fe62f869a817aaaa5a6099d7dee0d18043cb1e2f579b3e82db3ac",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:01.493768+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/blob/main/THIRD_PARTY_NOTICES.md",
+      "url_sha1_16": "50933ad6d37494ef",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0003-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/50933ad6d37494ef-THIRD_PARTY_NOTICES.md",
+      "bytes": 175170,
+      "sha256": "2f5632f50acfb0765ae97e8ee3912b33058241f613e33fc07705b9a007bc1cf6",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:01.511875+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/releases/download/v0.1.0/MaVo-0.1.0-arm64.zip",
+      "url_sha1_16": "22be1fa743091c64",
+      "classification": "github-attachment",
+      "sources": [
+        "release-assets-manifest.json",
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/22be1fa743091c64-MaVo-0.1.0-arm64.zip",
+      "bytes": 2529764,
+      "sha256": "98c2471fc34ef29a473de1d5ac6e58f6ba1ecec7021d45e9a24bbcf271d32c35",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:01.908772+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/releases/download/v0.1.0/MaVo-0.1.0-arm64.zip.sha256",
+      "url_sha1_16": "904fef49b70366e8",
+      "classification": "github-attachment",
+      "sources": [
+        "release-assets-manifest.json",
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/904fef49b70366e8-MaVo-0.1.0-arm64.zip.sha256",
+      "bytes": 87,
+      "sha256": "64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:01.910955+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/releases/download/v0.1.1/MaVo-0.1.1-arm64.zip",
+      "url_sha1_16": "e278e685dc0f84c2",
+      "classification": "github-attachment",
+      "sources": [
+        "release-assets-manifest.json",
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/e278e685dc0f84c2-MaVo-0.1.1-arm64.zip",
+      "bytes": 2537171,
+      "sha256": "ecd52aa500d3003c09280dec5809f22eaecfb349303eff85a38353009909d2e4",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:02.135137+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/releases/download/v0.1.1/MaVo-0.1.1-arm64.zip.sha256",
+      "url_sha1_16": "8273f42986d3ad19",
+      "classification": "github-attachment",
+      "sources": [
+        "release-assets-manifest.json",
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/8273f42986d3ad19-MaVo-0.1.1-arm64.zip.sha256",
+      "bytes": 87,
+      "sha256": "6778ed5f81bb61ceff0c827ff08291717c3c48bdca84948f3b090cc8ea35e054",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:02.545020+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/releases/download/v0.1.2/MaVo-0.1.2-arm64.zip",
+      "url_sha1_16": "99f1b25dea536a16",
+      "classification": "github-attachment",
+      "sources": [
+        "release-assets-manifest.json",
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/99f1b25dea536a16-MaVo-0.1.2-arm64.zip",
+      "bytes": 2562014,
+      "sha256": "b36ff48e9170081fce3029b8fb06f6fd9549efdc747422d047967f3de20e49a4",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:02.620509+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/releases/download/v0.1.2/MaVo-0.1.2-arm64.zip.sha256",
+      "url_sha1_16": "e34806460a6a9a00",
+      "classification": "github-attachment",
+      "sources": [
+        "release-assets-manifest.json",
+        "releases.json",
+        "upstream-releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/e34806460a6a9a00-MaVo-0.1.2-arm64.zip.sha256",
+      "bytes": 87,
+      "sha256": "5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:02.705333+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/workflows/CI/badge.svg",
+      "url_sha1_16": "ca2a6c72ebc5d18e",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/ca2a6c72ebc5d18e-badge.svg",
+      "bytes": 2263,
+      "sha256": "ad5834178f7599af9fdda11629d49cae07f2997beec49821b2920eff5bfd50e7",
+      "status": 200,
+      "content_type": "image/svg+xml; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:02.991527+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/moluncn/mavo/workflows/Release/badge.svg",
+      "url_sha1_16": "a3605a5d1ff342fa",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/a3605a5d1ff342fa-badge.svg",
+      "bytes": 2279,
+      "sha256": "42ba98a60a0bb3b0ad908f024db145f9c5b831eb7df822f56ac578ee7d7215b3",
+      "status": 200,
+      "content_type": "image/svg+xml; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:49:03.481923+00:00",
+      "error": null
+    }
+  ]
+}

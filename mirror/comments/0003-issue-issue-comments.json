@@ -1,0 +1,49 @@
+[
+  {
+    "url": "https://api.github.com/repos/moluncn/mavo/issues/comments/6603489580",
+    "html_url": "https://github.com/moluncn/mavo/issues/3#issuecomment-6603489580",
+    "issue_url": "https://api.github.com/repos/moluncn/mavo/issues/3",
+    "id": 6603489580,
+    "node_id": "IC_kwDOTXffY88AAAABiZlBLA",
+    "user": {
+      "login": "davezfr",
+      "id": 18444050,
+      "node_id": "MDQ6VXNlcjE4NDQ0MDUw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18444050?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/davezfr",
+      "html_url": "https://github.com/davezfr",
+      "followers_url": "https://api.github.com/users/davezfr/followers",
+      "following_url": "https://api.github.com/users/davezfr/following{/other_user}",
+      "gists_url": "https://api.github.com/users/davezfr/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/davezfr/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/davezfr/subscriptions",
+      "organizations_url": "https://api.github.com/users/davezfr/orgs",
+      "repos_url": "https://api.github.com/users/davezfr/repos",
+      "events_url": "https://api.github.com/users/davezfr/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/davezfr/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-11-03T12:13:24Z",
+    "updated_at": "2026-11-03T12:13:24Z",
+    "body": "@moluncn 再跟进一下楼上的请求。我们也想复现 MaVo 随附的 `.5` 版 `qdc507_aprv3.ko` 和 `qdc507_voice.ko`，目前仓库里的 `MODULE-REPORT.md` 对应的是 `.2` 版。\n\n方便的话，能否分享一下编译这两个 `.5` 模块时用的源码版本、补丁、内核 `.config`、工具链版本和构建命令？如果已有脚本或上游说明，贴个链接就好。谢谢！",
+    "author_association": "NONE",
+    "pin": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/moluncn/mavo/issues/comments/6603489580/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null
+  }
+]

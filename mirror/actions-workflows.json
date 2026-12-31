@@ -1,0 +1,29 @@
+{
+  "total_count": 2,
+  "workflows": [
+    {
+      "id": 312578072,
+      "node_id": "W_kwDOTXffY84SoZAY",
+      "name": "CI",
+      "path": ".github/workflows/ci.yml",
+      "state": "active",
+      "created_at": "2026-07-14T05:06:56.000+08:00",
+      "updated_at": "2026-07-14T05:06:56.000+08:00",
+      "url": "https://api.github.com/repos/moluncn/mavo/actions/workflows/312578072",
+      "html_url": "https://github.com/moluncn/mavo/blob/main/.github/workflows/ci.yml",
+      "badge_url": "https://github.com/moluncn/mavo/workflows/CI/badge.svg"
+    },
+    {
+      "id": 312578073,
+      "node_id": "W_kwDOTXffY84SoZAZ",
+      "name": "Release",
+      "path": ".github/workflows/release.yml",
+      "state": "active",
+      "created_at": "2026-07-14T05:06:57.000+08:00",
+      "updated_at": "2026-07-14T05:06:57.000+08:00",
+      "url": "https://api.github.com/repos/moluncn/mavo/actions/workflows/312578073",
+      "html_url": "https://github.com/moluncn/mavo/blob/main/.github/workflows/release.yml",
+      "badge_url": "https://github.com/moluncn/mavo/workflows/Release/badge.svg"
+    }
+  ]
+}

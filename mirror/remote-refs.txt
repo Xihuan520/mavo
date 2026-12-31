@@ -1,0 +1,8 @@
+0443dfdaf8aec086fd76ba2ee9152fd908114524	HEAD
+0443dfdaf8aec086fd76ba2ee9152fd908114524	refs/heads/main
+0443dfdaf8aec086fd76ba2ee9152fd908114524	refs/tags/v0.1.2^{}
+5cf64510f91a2ca2e5f42eb179e0621bf044556f	refs/tags/v0.1.0
+67a3fa030de4172cb66697cba111ff5b18e4aa75	refs/tags/v0.1.1
+987deea8dd04441d9b706d4eaa800e397aaba9e5	refs/tags/v0.1.2
+b57d73c967aaddafbc434f533d1a5009523e30ef	refs/tags/v0.1.1^{}
+bb8b33ac6ff41efdb936e3f970aa67224877bd4d	refs/tags/v0.1.0^{}

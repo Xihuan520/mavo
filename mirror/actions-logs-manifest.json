@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-31T19:47:48.588319+00:00",
+  "total_runs": 7,
+  "downloaded_or_cached": 0,
+  "failed": [
+    {
+      "run_id": 29342328129,
+      "error": "HTTPError: HTTP Error 410: Gone"
+    },
+    {
+      "run_id": 29342135728,
+      "error": "HTTPError: HTTP Error 410: Gone"
+    },
+    {
+      "run_id": 29314859998,
+      "error": "HTTPError: HTTP Error 410: Gone"
+    },
+    {
+      "run_id": 29314858183,
+      "error": "HTTPError: HTTP Error 410: Gone"
+    },
+    {
+      "run_id": 29285294392,
+      "error": "HTTPError: HTTP Error 410: Gone"
+    },
+    {
+      "run_id": 29285106796,
+      "error": "HTTPError: HTTP Error 410: Gone"
+    },
+    {
+      "run_id": 29285096975,
+      "error": "HTTPError: HTTP Error 410: Gone"
+    }
+  ],
+  "files": [
+    {
+      "run_id": 29342328129,
+      "name": "Release",
+      "event": "push",
+      "head_branch": "v0.1.2",
+      "conclusion": "success",
+      "html_url": "https://github.com/moluncn/mavo/actions/runs/29342328129",
+      "path": "/home/user/mavo-mirror-20270101/metadata/actions-logs/29342328129.zip",
+      "bytes": 0,
+      "sha256": null,
+      "cached": false,
+      "error": "HTTPError: HTTP Error 410: Gone",
+      "ok": false
+    },
+    {
+      "run_id": 29342135728,
+      "name": "CI",
+      "event": "push",
+      "head_branch": "main",
+      "conclusion": "success",
+      "html_url": "https://github.com/moluncn/mavo/actions/runs/29342135728",
+      "path": "/home/user/mavo-mirror-20270101/metadata/actions-logs/29342135728.zip",
+      "bytes": 0,
+      "sha256": null,
+      "cached": false,
+      "error": "HTTPError: HTTP Error 410: Gone",
+      "ok": false
+    },
+    {
+      "run_id": 29314859998,
+      "name": "Release",
+      "event": "push",
+      "head_branch": "v0.1.1",
+      "conclusion": "success",
+      "html_url": "https://github.com/moluncn/mavo/actions/runs/29314859998",
+      "path": "/home/user/mavo-mirror-20270101/metadata/actions-logs/29314859998.zip",
+      "bytes": 0,
+      "sha256": null,
+      "cached": false,
+      "error": "HTTPError: HTTP Error 410: Gone",
+      "ok": false
+    },
+    {
+      "run_id": 29314858183,
+      "name": "CI",
+      "event": "push",
+      "head_branch": "main",
+      "conclusion": "success",
+      "html_url": "https://github.com/moluncn/mavo/actions/runs/29314858183",
+      "path": "/home/user/mavo-mirror-20270101/metadata/actions-logs/29314858183.zip",
+      "bytes": 0,
+      "sha256": null,
+      "cached": false,
+      "error": "HTTPError: HTTP Error 410: Gone",
+      "ok": false
+    },
+    {
+      "run_id": 29285294392,
+      "name": "CI",
+      "event": "push",
+      "head_branch": "main",
+      "conclusion": "success",
+      "html_url": "https://github.com/moluncn/mavo/actions/runs/29285294392",
+      "path": "/home/user/mavo-mirror-20270101/metadata/actions-logs/29285294392.zip",
+      "bytes": 0,
+      "sha256": null,
+      "cached": false,
+      "error": "HTTPError: HTTP Error 410: Gone",
+      "ok": false
+    },
+    {
+      "run_id": 29285106796,
+      "name": "Release",
+      "event": "push",
+      "head_branch": "v0.1.0",
+      "conclusion": "success",
+      "html_url": "https://github.com/moluncn/mavo/actions/runs/29285106796",
+      "path": "/home/user/mavo-mirror-20270101/metadata/actions-logs/29285106796.zip",
+      "bytes": 0,
+      "sha256": null,
+      "cached": false,
+      "error": "HTTPError: HTTP Error 410: Gone",
+      "ok": false
+    },
+    {
+      "run_id": 29285096975,
+      "name": "CI",
+      "event": "push",
+      "head_branch": "main",
+      "conclusion": "success",
+      "html_url": "https://github.com/moluncn/mavo/actions/runs/29285096975",
+      "path": "/home/user/mavo-mirror-20270101/metadata/actions-logs/29285096975.zip",
+      "bytes": 0,
+      "sha256": null,
+      "cached": false,
+      "error": "HTTPError: HTTP Error 410: Gone",
+      "ok": false
+    }
+  ]
+}

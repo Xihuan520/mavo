@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-31T19:49:28.094570+00:00",
+  "git": {
+    "local_count": 4,
+    "remote_count": 4,
+    "mismatches": [],
+    "missing_remote": [],
+    "extra_remote": []
+  },
+  "checksums": {
+    "ok": 4,
+    "failed": [],
+    "missing": []
+  },
+  "release_assets": {
+    "local_count": 5,
+    "remote_count": 5,
+    "size_mismatches": [],
+    "missing_remote": []
+  },
+  "bundle_verify": {
+    "ok": true,
+    "output": "The bundle contains these 4 refs:\n0443dfdaf8aec086fd76ba2ee9152fd908114524 refs/heads/main\n5cf64510f91a2ca2e5f42eb179e0621bf044556f refs/tags/v0.1.0\n67a3fa030de4172cb66697cba111ff5b18e4aa75 refs/tags/v0.1.1\n987deea8dd04441d9b706d4eaa800e397aaba9e5 refs/tags/v0.1.2\nThe bundle records a complete history.\n/home/user/mavo-mirror-20270101/archive/20270101-034806/mavo-all-refs-20270101-034806.bundle is okay"
+  },
+  "ok": true
+}

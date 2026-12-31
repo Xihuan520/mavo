@@ -1,0 +1,32 @@
+[
+  {
+    "name": "v0.1.2",
+    "zipball_url": "https://api.github.com/repos/moluncn/mavo/zipball/refs/tags/v0.1.2",
+    "tarball_url": "https://api.github.com/repos/moluncn/mavo/tarball/refs/tags/v0.1.2",
+    "commit": {
+      "sha": "0443dfdaf8aec086fd76ba2ee9152fd908114524",
+      "url": "https://api.github.com/repos/moluncn/mavo/commits/0443dfdaf8aec086fd76ba2ee9152fd908114524"
+    },
+    "node_id": "REF_kwDOTXffY7ByZWZzL3RhZ3MvdjAuMS4y"
+  },
+  {
+    "name": "v0.1.1",
+    "zipball_url": "https://api.github.com/repos/moluncn/mavo/zipball/refs/tags/v0.1.1",
+    "tarball_url": "https://api.github.com/repos/moluncn/mavo/tarball/refs/tags/v0.1.1",
+    "commit": {
+      "sha": "b57d73c967aaddafbc434f533d1a5009523e30ef",
+      "url": "https://api.github.com/repos/moluncn/mavo/commits/b57d73c967aaddafbc434f533d1a5009523e30ef"
+    },
+    "node_id": "REF_kwDOTXffY7ByZWZzL3RhZ3MvdjAuMS4x"
+  },
+  {
+    "name": "v0.1.0",
+    "zipball_url": "https://api.github.com/repos/moluncn/mavo/zipball/refs/tags/v0.1.0",
+    "tarball_url": "https://api.github.com/repos/moluncn/mavo/tarball/refs/tags/v0.1.0",
+    "commit": {
+      "sha": "bb8b33ac6ff41efdb936e3f970aa67224877bd4d",
+      "url": "https://api.github.com/repos/moluncn/mavo/commits/bb8b33ac6ff41efdb936e3f970aa67224877bd4d"
+    },
+    "node_id": "REF_kwDOTXffY7ByZWZzL3RhZ3MvdjAuMS4w"
+  }
+]
