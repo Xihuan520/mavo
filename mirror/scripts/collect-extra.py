@@ -135,12 +135,19 @@ def expected_digest(asset: dict[str, Any]) -> str | None:
     return None
 
 
-def collect_actions(root: Path, up: str, token: str) -> dict[str, Any]:
+def collect_actions(
+    root: Path,
+    up: str,
+    token: str,
+    logs_name: str = "actions-logs",
+    runs_name: str = "actions-runs.json",
+    manifest_name: str = "actions-logs-manifest.json",
+) -> dict[str, Any]:
     meta = root / "metadata"
-    logs_dir = meta / "actions-logs"
+    logs_dir = meta / logs_name
     logs_dir.mkdir(parents=True, exist_ok=True)
     runs = gh_json(f"repos/{up}/actions/runs?per_page=100").get("workflow_runs", [])
-    (meta / "actions-runs.json").write_text(
+    (meta / runs_name).write_text(
         json.dumps({"generated_at": now_iso(), "total_count": len(runs),
                     "workflow_runs": runs}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -191,7 +198,7 @@ def collect_actions(root: Path, up: str, token: str) -> dict[str, Any]:
         "downloaded_or_cached": sum(x.get("ok") for x in files),
         "failed": failed, "files": files,
     }
-    (meta / "actions-logs-manifest.json").write_text(
+    (meta / manifest_name).write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return report
 
@@ -289,6 +296,9 @@ def main() -> None:
     p.add_argument("--up", default="moluncn/mavo")
     p.add_argument("--actions", action="store_true")
     p.add_argument("--releases", action="store_true")
+    p.add_argument("--actions-dir", default="actions-logs")
+    p.add_argument("--runs-name", default="actions-runs.json")
+    p.add_argument("--manifest-name", default="actions-logs-manifest.json")
     args = p.parse_args()
 
     root = Path(args.root).resolve()
@@ -296,7 +306,12 @@ def main() -> None:
     token = gh_token()
     output: dict[str, Any] = {"generated_at": now_iso()}
     if args.actions or not (args.actions or args.releases):
-        output["actions"] = collect_actions(root, args.up, token)
+        output["actions"] = collect_actions(
+            root, args.up, token,
+            logs_name=args.actions_dir,
+            runs_name=args.runs_name,
+            manifest_name=args.manifest_name,
+        )
     if args.releases or not (args.actions or args.releases):
         output["releases"] = collect_releases(root, args.up, token)
     print(json.dumps(output, ensure_ascii=False, indent=2))

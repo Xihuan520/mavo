@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-31T19:59:44.359647+00:00",
+  "upstream": "moluncn/mavo",
+  "target": "Xihuan520/mavo",
+  "run_id": "20270101-034806",
+  "default_branch": "main",
+  "mirror_sha": "0443dfdaf8aec086fd76ba2ee9152fd908114524",
+  "archive_release": "https://github.com/Xihuan520/mavo/releases/tag/archive-20270101-034806",
+  "git": {
+    "source_refs": 8,
+    "local_refs": 5,
+    "remote_refs": 10,
+    "mismatches": [],
+    "additive_metadata_commits": [
+      {
+        "ref": "refs/heads/main",
+        "upstream": "0443dfdaf8aec086fd76ba2ee9152fd908114524",
+        "target": "27dc867d00e67143860c15bfd87ac868eeb7603b"
+      }
+    ],
+    "bundle_verify_ok": true
+  },
+  "metadata": {
+    "issues": 4,
+    "pull_requests": 0,
+    "issue_comments": 7,
+    "timeline_events": 13,
+    "releases": 3,
+    "release_assets": 6,
+    "labels": 9,
+    "forks": 24,
+    "metadata_errors": 0
+  },
+  "attachments": {
+    "github_links_total": 1604,
+    "candidates": 19,
+    "downloaded_or_cached": 12,
+    "generic_failure_count": 7,
+    "generic_failures": [
+      {
+        "url": "https://api.github.com/repos/moluncn/mavo/releases/353433787/assets",
+        "status": 403,
+        "error": "HTTP 403: Forbidden",
+        "sources": [
+          "releases.json",
+          "upstream-releases.json"
+        ],
+        "attempts": 1
+      },
+      {
+        "url": "https://api.github.com/repos/moluncn/mavo/releases/353631067/assets",
+        "status": 403,
+        "error": "HTTP 403: Forbidden",
+        "sources": [
+          "releases.json",
+          "upstream-releases.json"
+        ],
+        "attempts": 1
+      },
+      {
+        "url": "https://api.github.com/repos/moluncn/mavo/releases/353867411/assets",
+        "status": 403,
+        "error": "HTTP 403: Forbidden",
+        "sources": [
+          "releases.json",
+          "upstream-releases.json"
+        ],
+        "attempts": 1
+      },
+      {
+        "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/475905977",
+        "status": 403,
+        "error": "HTTP 403: Forbidden",
+        "sources": [
+          "releases.json",
+          "upstream-releases.json"
+        ],
+        "attempts": 1
+      },
+      {
+        "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476416808",
+        "status": 403,
+        "error": "HTTP 403: Forbidden",
+        "sources": [
+          "releases.json",
+          "upstream-releases.json"
+        ],
+        "attempts": 1
+      },
+      {
+        "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476416809",
+        "status": 403,
+        "error": "HTTP 403: Forbidden",
+        "sources": [
+          "releases.json",
+          "upstream-releases.json"
+        ],
+        "attempts": 1
+      },
+      {
+        "url": "https://api.github.com/repos/moluncn/mavo/releases/assets/476811137",
+        "status": 403,
+        "error": "HTTP 403: Forbidden",
+        "sources": [
+          "releases.json",
+          "upstream-releases.json"
+        ],
+        "attempts": 1
+      }
+    ],
+    "external_pdf": {
+      "url": "https://auroraevernet.ru/upload/iblock/f57/xkjhy4olve0k1n8e0z43hq4nk5h604d2.pdf",
+      "source": "THIRD_PARTY_NOTICES.md",
+      "path": "metadata/external-files/xkjhy4olve0k1n8e0z43hq4nk5h604d2.pdf",
+      "bytes": 421107,
+      "sha256": "87fcff3b49f4d550b1770b420a2c15138a99c354b7cbad985601a77d25041a34",
+      "fetched_at": "2026-12-31T19:50:31.337000+00:00",
+      "status": "downloaded"
+    },
+    "note": "The seven generic API-asset 403 records were caused by the older gh token command unsupported in this environment. All six upstream Release files were independently downloaded, hash-verified, and published under original or hash-suffixed names."
+  },
+  "actions": {
+    "upstream_runs": 7,
+    "upstream_logs_downloaded": 0,
+    "upstream_logs_failed": 7,
+    "upstream_availability": [
+      {
+        "run_id": 29285096975,
+        "http_status": 410,
+        "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:36 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: ADFE:BE3B5:621F91B:9A667C1:6B36B20B\nX-Oauth-Clien"
+      },
+      {
+        "run_id": 29285106796,
+        "http_status": 410,
+        "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:35 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: 9BBE:E4A61:61EEBF2:9A35731:6B36B20B\nX-Oauth-Clien"
+      },
+      {
+        "run_id": 29285294392,
+        "http_status": 410,
+        "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:34 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: 991A:209105:6185C36:99C87D9:6B36B20A\nX-Oauth-Clie"
+      },
+      {
+        "run_id": 29314858183,
+        "http_status": 410,
+        "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:34 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: E5FE:0F0C:18D9154:2780716:6B36B209\nX-Oauth-Client"
+      },
+      {
+        "run_id": 29314859998,
+        "http_status": 410,
+        "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:33 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: D514:D3E0A:6147B42:99955F0:6B36B209\nX-Oauth-Clien"
+      },
+      {
+        "run_id": 29342135728,
+        "http_status": 410,
+        "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:32 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: D618:0F32:557F3F:899C59:6B36B208\nX-Oauth-Client-I"
+      },
+      {
+        "run_id": 29342328129,
+        "http_status": 410,
+        "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:31 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: D4FE:2B8673:61AF5C1:99FAACB:6B36B207\nX-Oauth-Clie"
+      }
+    ],
+    "target_runs": 5,
+    "target_logs_downloaded": 5,
+    "target_logs_failed": 0
+  },
+  "releases": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/Xihuan520/mavo/releases/tag/v0.1.2",
+      "target_release_id": 505774991,
+      "target_body_is_generated_changelog": true,
+      "assets": [
+        {
+          "name": "MaVo-0.1.2-arm64.zip",
+          "expected_sha256": "b36ff48e9170081fce3029b8fb06f6fd9549efdc747422d047967f3de20e49a4",
+          "local_sha256": "b36ff48e9170081fce3029b8fb06f6fd9549efdc747422d047967f3de20e49a4",
+          "state": "preserved-with-hash-suffix",
+          "remote_original_name": "MaVo-0.1.2-arm64.zip",
+          "preserved_name": "MaVo-0.1.2-arm64.b36ff48e9170.zip",
+          "remote_sha256": "b36ff48e9170081fce3029b8fb06f6fd9549efdc747422d047967f3de20e49a4",
+          "size": 2562014
+        },
+        {
+          "name": "MaVo-0.1.2-arm64.zip.sha256",
+          "expected_sha256": "5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8",
+          "local_sha256": "5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8",
+          "state": "preserved-with-hash-suffix",
+          "remote_original_name": "MaVo-0.1.2-arm64.zip.sha256",
+          "preserved_name": "MaVo-0.1.2-arm64.zip.5c42bf12b919.sha256",
+          "remote_sha256": "5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8",
+          "size": 87
+        }
+      ],
+      "source_archive": {
+        "name": "mavo-v0.1.2-source-archive.tar.gz",
+        "ok": true,
+        "sha256": "a7cf518e35ce395104c0775f08b0423c0e4d561608eaa970f44ed657af18b1d8",
+        "bytes": 2150501
+      },
+      "upstream_notes": {
+        "name": "UPSTREAM-RELEASE-NOTES.md",
+        "ok": true,
+        "sha256": "475213785922912dcbb66c214435ebde14b5c01911ad5a724c934cbdc35400e6"
+      }
+    },
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/Xihuan520/mavo/releases/tag/v0.1.1",
+      "target_release_id": 505774903,
+      "target_body_is_generated_changelog": true,
+      "assets": [
+        {
+          "name": "MaVo-0.1.1-arm64.zip",
+          "expected_sha256": "ecd52aa500d3003c09280dec5809f22eaecfb349303eff85a38353009909d2e4",
+          "local_sha256": "ecd52aa500d3003c09280dec5809f22eaecfb349303eff85a38353009909d2e4",
+          "state": "preserved-with-hash-suffix",
+          "remote_original_name": "MaVo-0.1.1-arm64.zip",
+          "preserved_name": "MaVo-0.1.1-arm64.ecd52aa500d3.zip",
+          "remote_sha256": "ecd52aa500d3003c09280dec5809f22eaecfb349303eff85a38353009909d2e4",
+          "size": 2537171
+        },
+        {
+          "name": "MaVo-0.1.1-arm64.zip.sha256",
+          "expected_sha256": "6778ed5f81bb61ceff0c827ff08291717c3c48bdca84948f3b090cc8ea35e054",
+          "local_sha256": "6778ed5f81bb61ceff0c827ff08291717c3c48bdca84948f3b090cc8ea35e054",
+          "state": "preserved-with-hash-suffix",
+          "remote_original_name": "MaVo-0.1.1-arm64.zip.sha256",
+          "preserved_name": "MaVo-0.1.1-arm64.zip.6778ed5f81bb.sha256",
+          "remote_sha256": "6778ed5f81bb61ceff0c827ff08291717c3c48bdca84948f3b090cc8ea35e054",
+          "size": 87
+        }
+      ],
+      "source_archive": {
+        "name": "mavo-v0.1.1-source-archive.tar.gz",
+        "ok": true,
+        "sha256": "5368edc502ce567eea20a6be636a91a79bb37b1aba0e5ebc34a9ec96d2f9d24d",
+        "bytes": 2144528
+      },
+      "upstream_notes": {
+        "name": "UPSTREAM-RELEASE-NOTES.md",
+        "ok": true,
+        "sha256": "1dc8dd6462b142fa7acf41de1ed9e432ffae487350341c73c7c53ecae766895e"
+      }
+    },
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/Xihuan520/mavo/releases/tag/v0.1.0",
+      "target_release_id": 505775511,
+      "target_body_is_generated_changelog": true,
+      "assets": [
+        {
+          "name": "MaVo-0.1.0-arm64.zip",
+          "expected_sha256": "98c2471fc34ef29a473de1d5ac6e58f6ba1ecec7021d45e9a24bbcf271d32c35",
+          "local_sha256": "98c2471fc34ef29a473de1d5ac6e58f6ba1ecec7021d45e9a24bbcf271d32c35",
+          "state": "preserved-with-hash-suffix",
+          "remote_original_name": "MaVo-0.1.0-arm64.zip",
+          "preserved_name": "MaVo-0.1.0-arm64.98c2471fc34e.zip",
+          "remote_sha256": "98c2471fc34ef29a473de1d5ac6e58f6ba1ecec7021d45e9a24bbcf271d32c35",
+          "size": 2529764
+        },
+        {
+          "name": "MaVo-0.1.0-arm64.zip.sha256",
+          "expected_sha256": "64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f",
+          "local_sha256": "64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f",
+          "state": "preserved-with-hash-suffix",
+          "remote_original_name": "MaVo-0.1.0-arm64.zip.sha256",
+          "preserved_name": "MaVo-0.1.0-arm64.zip.64915f470ef3.sha256",
+          "remote_sha256": "64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f",
+          "size": 87
+        }
+      ],
+      "source_archive": {
+        "name": "mavo-v0.1.0-source-archive.tar.gz",
+        "ok": true,
+        "sha256": "afed504f09876bd50a962d32ddad9ecede8262c4185a8dceee8dcff9b6b1a912",
+        "bytes": 2142939
+      },
+      "upstream_notes": {
+        "name": "UPSTREAM-RELEASE-NOTES.md",
+        "ok": true,
+        "sha256": "1ac3e29e752c621e2dfb907ce942a9090fbb60c019005b6516c5b995dff8bc94"
+      }
+    }
+  ],
+  "release_publish_warnings": [
+    {
+      "tag": "v0.1.2",
+      "asset": "MaVo-0.1.2-arm64.zip",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.2",
+      "asset": "MaVo-0.1.2-arm64.zip.sha256",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.1",
+      "asset": "MaVo-0.1.1-arm64.zip",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.1",
+      "asset": "MaVo-0.1.1-arm64.zip.sha256",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.0",
+      "asset": "MaVo-0.1.0-arm64.zip",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.0",
+      "asset": "MaVo-0.1.0-arm64.zip.sha256",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    }
+  ],
+  "failures": [],
+  "ok": true
+}

@@ -1,0 +1,9 @@
+98c2471fc34ef29a473de1d5ac6e58f6ba1ecec7021d45e9a24bbcf271d32c35  release-assets/v0.1.0/MaVo-0.1.0-arm64.zip
+64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f  release-assets/v0.1.0/MaVo-0.1.0-arm64.zip.sha256
+ecd52aa500d3003c09280dec5809f22eaecfb349303eff85a38353009909d2e4  release-assets/v0.1.1/MaVo-0.1.1-arm64.zip
+6778ed5f81bb61ceff0c827ff08291717c3c48bdca84948f3b090cc8ea35e054  release-assets/v0.1.1/MaVo-0.1.1-arm64.zip.sha256
+b36ff48e9170081fce3029b8fb06f6fd9549efdc747422d047967f3de20e49a4  release-assets/v0.1.2/MaVo-0.1.2-arm64.zip
+5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8  release-assets/v0.1.2/MaVo-0.1.2-arm64.zip.sha256
+afed504f09876bd50a962d32ddad9ecede8262c4185a8dceee8dcff9b6b1a912  tag-source/mavo-v0.1.0-source-archive.tar.gz
+5368edc502ce567eea20a6be636a91a79bb37b1aba0e5ebc34a9ec96d2f9d24d  tag-source/mavo-v0.1.1-source-archive.tar.gz
+a7cf518e35ce395104c0775f08b0423c0e4d561608eaa970f44ed657af18b1d8  tag-source/mavo-v0.1.2-source-archive.tar.gz

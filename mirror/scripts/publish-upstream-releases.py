@@ -65,8 +65,7 @@ def gh_json(cmd: list[str]) -> Any:
 
 def target_release(target: str, tag: str) -> dict[str, Any] | None:
     p = run([
-        "gh", "release", "view", tag, "--repo", target,
-        "--json", "id,tag,name,body,targetCommitish,assets,url",
+        "gh", "api", f"repos/{target}/releases/tags/{tag}",
     ], check=False)
     if p.returncode != 0:
         return None
@@ -87,13 +86,29 @@ def download_remote_asset(target: str, asset_id: int, dest: Path) -> str:
     return sha256_file(dest)
 
 
+def wait_for_release(target: str, tag: str, attempts: int = 20) -> dict[str, Any] | None:
+    for i in range(attempts):
+        release = target_release(target, tag)
+        if release:
+            return release
+        if i < attempts - 1:
+            time.sleep(2)
+    return None
+
+
 def ensure_release(target: str, rel: dict[str, Any], notes_dir: Path) -> dict[str, Any]:
     tag = rel["tag"]
     existing = target_release(target, tag)
-    notes_dir.mkdir(parents=True, exist_ok=True)
-    notes_path = notes_dir / f"{tag}.md"
+    tag_notes_dir = notes_dir / tag
+    tag_notes_dir.mkdir(parents=True, exist_ok=True)
+    notes_path = tag_notes_dir / "UPSTREAM-RELEASE-NOTES.md"
     body = rel.get("body") or ""
     notes_path.write_text(body, encoding="utf-8")
+    # Preserve the older per-tag filename used by the first idempotent run as
+    # well; it is a local copy and does not delete any uploaded asset.
+    legacy_path = notes_dir / f"{tag}.md"
+    if not legacy_path.exists():
+        legacy_path.write_text(body, encoding="utf-8")
 
     if existing:
         return existing
@@ -109,9 +124,14 @@ def ensure_release(target: str, rel: dict[str, Any], notes_dir: Path) -> dict[st
         cmd.append("--prerelease")
     if rel.get("draft"):
         cmd.append("--draft")
-    run(cmd, timeout=300)
-    time.sleep(2)
-    created = target_release(target, tag)
+    try:
+        run(cmd, timeout=300)
+    except RuntimeError as e:
+        # A tag can exist and a concurrent workflow/request can create the
+        # release between view and create.  Fetch it instead of failing.
+        if "already exists" not in str(e).lower():
+            raise
+    created = wait_for_release(target, tag)
     if not created:
         raise RuntimeError(f"release {tag} was not found after creation")
     return created
@@ -132,6 +152,28 @@ def upload_missing(
         "name": name, "local_path": str(local), "bytes": local.stat().st_size,
         "sha256": sha256_file(local), "action": "unknown",
     }
+
+    preserved_name = f"{local.stem}.{result['sha256'][:12]}{local.suffix}"
+    preserved_existing = remote_assets.get(preserved_name)
+    if preserved_existing:
+        preserved_digest = (preserved_existing.get("digest") or "").lower()
+        if preserved_digest.startswith("sha256:"):
+            preserved_digest = preserved_digest.split(":", 1)[1]
+        if preserved_digest == result["sha256"] or (
+            int(preserved_existing.get("size") or 0) == local.stat().st_size
+        ):
+            result.update(
+                action="skipped-existing-preserved-original",
+                upload_name=preserved_name,
+                remote_id=preserved_existing.get("id"),
+                remote_size=preserved_existing.get("size"),
+                remote_sha256=preserved_digest or result["sha256"],
+                warning=(
+                    "CI-generated asset with the original filename differs; "
+                    "the verified upstream file is preserved under a hash-suffixed name"
+                ),
+            )
+            return result
 
     if remote:
         remote_size = int(remote.get("size") or 0)
@@ -212,11 +254,14 @@ def main() -> None:
     releases = json.loads((meta / "upstream-releases.json").read_text("utf-8"))["releases"]
     publish_rows: list[dict[str, Any]] = []
     failures: list[dict[str, str]] = []
+    warnings: list[dict[str, str]] = []
 
     for upstream_rel in releases:
-        tag = upstream_rel["tag"]
+        tag = upstream_rel.get("tag") or upstream_rel["tag_name"]
+        normalized_rel = {**upstream_rel, "tag": tag}
         try:
-            target_rel = ensure_release(args.target, upstream_rel, notes_dir)
+            target_rel = ensure_release(args.target, normalized_rel, notes_dir)
+            notes_path = notes_dir / tag / "UPSTREAM-RELEASE-NOTES.md"
             remote_assets = {
                 a["name"]: a for a in target_rel.get("assets", [])
                 if isinstance(a, dict)
@@ -235,8 +280,9 @@ def main() -> None:
                 )
                 uploads.append(rec)
                 if rec.get("warning"):
-                    failures.append({"tag": tag, "asset": asset["name"],
-                                     "error": rec["warning"]})
+                    warnings.append({"tag": tag, "asset": asset["name"],
+                                     "warning": rec["warning"],
+                                     "action": rec.get("action")})
 
             src = local_rel["source_tarball"]
             if src.get("bytes", 0) > 0:
@@ -258,11 +304,20 @@ def main() -> None:
                 )
                 uploads.append(src_rec)
 
+            # Preserve the exact upstream release note text as a separate file.
+            # CI-generated releases may have a different generated body, so do
+            # not overwrite their body or any of their binary assets.
+            notes_rec = upload_missing(
+                args.target, tag, notes_path, remote_assets,
+                None, verify_dir, conflicts_dir,
+            )
+            uploads.append(notes_rec)
+
             final = target_release(args.target, tag)
             publish_rows.append({
                 "tag": tag,
                 "target_release_id": final.get("id") if final else None,
-                "url": final.get("url") if final else None,
+                "url": (final.get("html_url") or final.get("url")) if final else None,
                 "target_assets": [a.get("name") for a in (final or {}).get("assets", [])],
                 "uploads": uploads,
             })
@@ -276,6 +331,7 @@ def main() -> None:
         "target": args.target,
         "release_count": len(publish_rows),
         "failures": failures,
+        "warnings": warnings,
         "releases": publish_rows,
     }
     out = meta / "release-publish-report.json"
@@ -295,6 +351,7 @@ def main() -> None:
     print(json.dumps({
         "releases": len(publish_rows),
         "failures": len(failures),
+        "warnings": len(warnings),
         "report": str(out),
     }, ensure_ascii=False, indent=2))
     if failures:

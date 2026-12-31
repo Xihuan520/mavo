@@ -1,0 +1,224 @@
+{
+  "generated_at": "2026-12-31T19:58:58.891321+00:00",
+  "upstream": "moluncn/mavo",
+  "target": "Xihuan520/mavo",
+  "release_count": 3,
+  "failures": [],
+  "warnings": [
+    {
+      "tag": "v0.1.2",
+      "asset": "MaVo-0.1.2-arm64.zip",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.2",
+      "asset": "MaVo-0.1.2-arm64.zip.sha256",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.1",
+      "asset": "MaVo-0.1.1-arm64.zip",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.1",
+      "asset": "MaVo-0.1.1-arm64.zip.sha256",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.0",
+      "asset": "MaVo-0.1.0-arm64.zip",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    },
+    {
+      "tag": "v0.1.0",
+      "asset": "MaVo-0.1.0-arm64.zip.sha256",
+      "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name",
+      "action": "skipped-existing-preserved-original"
+    }
+  ],
+  "releases": [
+    {
+      "tag": "v0.1.2",
+      "target_release_id": 505774991,
+      "url": "https://github.com/Xihuan520/mavo/releases/tag/v0.1.2",
+      "target_assets": [
+        "MaVo-0.1.2-arm64.b36ff48e9170.zip",
+        "MaVo-0.1.2-arm64.zip",
+        "MaVo-0.1.2-arm64.zip.5c42bf12b919.sha256",
+        "MaVo-0.1.2-arm64.zip.sha256",
+        "mavo-v0.1.2-source-archive.tar.gz",
+        "UPSTREAM-RELEASE-NOTES.md",
+        "v0.1.2.md"
+      ],
+      "uploads": [
+        {
+          "name": "MaVo-0.1.2-arm64.zip",
+          "local_path": "/home/user/mavo-mirror-20270101/release-assets/v0.1.2/MaVo-0.1.2-arm64.zip",
+          "bytes": 2562014,
+          "sha256": "b36ff48e9170081fce3029b8fb06f6fd9549efdc747422d047967f3de20e49a4",
+          "action": "skipped-existing-preserved-original",
+          "upload_name": "MaVo-0.1.2-arm64.b36ff48e9170.zip",
+          "remote_id": 979940205,
+          "remote_size": 2562014,
+          "remote_sha256": "b36ff48e9170081fce3029b8fb06f6fd9549efdc747422d047967f3de20e49a4",
+          "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name"
+        },
+        {
+          "name": "MaVo-0.1.2-arm64.zip.sha256",
+          "local_path": "/home/user/mavo-mirror-20270101/release-assets/v0.1.2/MaVo-0.1.2-arm64.zip.sha256",
+          "bytes": 87,
+          "sha256": "5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8",
+          "action": "skipped-existing-preserved-original",
+          "upload_name": "MaVo-0.1.2-arm64.zip.5c42bf12b919.sha256",
+          "remote_id": 979940530,
+          "remote_size": 87,
+          "remote_sha256": "5c42bf12b919664a3bb84eb6903daa82a097ce7c2bf041eae68e0f86515aa6d8",
+          "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name"
+        },
+        {
+          "name": "mavo-v0.1.2-source-archive.tar.gz",
+          "local_path": "/home/user/mavo-mirror-20270101/tag-source/mavo-v0.1.2-source-archive.tar.gz",
+          "bytes": 2150501,
+          "sha256": "a7cf518e35ce395104c0775f08b0423c0e4d561608eaa970f44ed657af18b1d8",
+          "action": "skipped-existing-verified",
+          "remote_id": 979940685,
+          "remote_size": 2150501,
+          "remote_sha256": "a7cf518e35ce395104c0775f08b0423c0e4d561608eaa970f44ed657af18b1d8"
+        },
+        {
+          "name": "UPSTREAM-RELEASE-NOTES.md",
+          "local_path": "/home/user/mavo-mirror-20270101/metadata/release-notes/v0.1.2/UPSTREAM-RELEASE-NOTES.md",
+          "bytes": 75,
+          "sha256": "475213785922912dcbb66c214435ebde14b5c01911ad5a724c934cbdc35400e6",
+          "action": "uploaded",
+          "upload_name": "UPSTREAM-RELEASE-NOTES.md",
+          "remote_id": null
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.1",
+      "target_release_id": 505774903,
+      "url": "https://github.com/Xihuan520/mavo/releases/tag/v0.1.1",
+      "target_assets": [
+        "MaVo-0.1.1-arm64.ecd52aa500d3.zip",
+        "MaVo-0.1.1-arm64.zip",
+        "MaVo-0.1.1-arm64.zip.6778ed5f81bb.sha256",
+        "MaVo-0.1.1-arm64.zip.sha256",
+        "mavo-v0.1.1-source-archive.tar.gz",
+        "UPSTREAM-RELEASE-NOTES.md",
+        "v0.1.1.md"
+      ],
+      "uploads": [
+        {
+          "name": "MaVo-0.1.1-arm64.zip",
+          "local_path": "/home/user/mavo-mirror-20270101/release-assets/v0.1.1/MaVo-0.1.1-arm64.zip",
+          "bytes": 2537171,
+          "sha256": "ecd52aa500d3003c09280dec5809f22eaecfb349303eff85a38353009909d2e4",
+          "action": "skipped-existing-preserved-original",
+          "upload_name": "MaVo-0.1.1-arm64.ecd52aa500d3.zip",
+          "remote_id": 979941107,
+          "remote_size": 2537171,
+          "remote_sha256": "ecd52aa500d3003c09280dec5809f22eaecfb349303eff85a38353009909d2e4",
+          "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name"
+        },
+        {
+          "name": "MaVo-0.1.1-arm64.zip.sha256",
+          "local_path": "/home/user/mavo-mirror-20270101/release-assets/v0.1.1/MaVo-0.1.1-arm64.zip.sha256",
+          "bytes": 87,
+          "sha256": "6778ed5f81bb61ceff0c827ff08291717c3c48bdca84948f3b090cc8ea35e054",
+          "action": "skipped-existing-preserved-original",
+          "upload_name": "MaVo-0.1.1-arm64.zip.6778ed5f81bb.sha256",
+          "remote_id": 979941378,
+          "remote_size": 87,
+          "remote_sha256": "6778ed5f81bb61ceff0c827ff08291717c3c48bdca84948f3b090cc8ea35e054",
+          "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name"
+        },
+        {
+          "name": "mavo-v0.1.1-source-archive.tar.gz",
+          "local_path": "/home/user/mavo-mirror-20270101/tag-source/mavo-v0.1.1-source-archive.tar.gz",
+          "bytes": 2144528,
+          "sha256": "5368edc502ce567eea20a6be636a91a79bb37b1aba0e5ebc34a9ec96d2f9d24d",
+          "action": "skipped-existing-verified",
+          "remote_id": 979941547,
+          "remote_size": 2144528,
+          "remote_sha256": "5368edc502ce567eea20a6be636a91a79bb37b1aba0e5ebc34a9ec96d2f9d24d"
+        },
+        {
+          "name": "UPSTREAM-RELEASE-NOTES.md",
+          "local_path": "/home/user/mavo-mirror-20270101/metadata/release-notes/v0.1.1/UPSTREAM-RELEASE-NOTES.md",
+          "bytes": 75,
+          "sha256": "1dc8dd6462b142fa7acf41de1ed9e432ffae487350341c73c7c53ecae766895e",
+          "action": "uploaded",
+          "upload_name": "UPSTREAM-RELEASE-NOTES.md",
+          "remote_id": null
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.0",
+      "target_release_id": 505775511,
+      "url": "https://github.com/Xihuan520/mavo/releases/tag/v0.1.0",
+      "target_assets": [
+        "MaVo-0.1.0-arm64.98c2471fc34e.zip",
+        "MaVo-0.1.0-arm64.zip",
+        "MaVo-0.1.0-arm64.zip.64915f470ef3.sha256",
+        "MaVo-0.1.0-arm64.zip.sha256",
+        "mavo-v0.1.0-source-archive.tar.gz",
+        "UPSTREAM-RELEASE-NOTES.md",
+        "v0.1.0.md"
+      ],
+      "uploads": [
+        {
+          "name": "MaVo-0.1.0-arm64.zip",
+          "local_path": "/home/user/mavo-mirror-20270101/release-assets/v0.1.0/MaVo-0.1.0-arm64.zip",
+          "bytes": 2529764,
+          "sha256": "98c2471fc34ef29a473de1d5ac6e58f6ba1ecec7021d45e9a24bbcf271d32c35",
+          "action": "skipped-existing-preserved-original",
+          "upload_name": "MaVo-0.1.0-arm64.98c2471fc34e.zip",
+          "remote_id": 979941818,
+          "remote_size": 2529764,
+          "remote_sha256": "98c2471fc34ef29a473de1d5ac6e58f6ba1ecec7021d45e9a24bbcf271d32c35",
+          "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name"
+        },
+        {
+          "name": "MaVo-0.1.0-arm64.zip.sha256",
+          "local_path": "/home/user/mavo-mirror-20270101/release-assets/v0.1.0/MaVo-0.1.0-arm64.zip.sha256",
+          "bytes": 87,
+          "sha256": "64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f",
+          "action": "skipped-existing-preserved-original",
+          "upload_name": "MaVo-0.1.0-arm64.zip.64915f470ef3.sha256",
+          "remote_id": 979942150,
+          "remote_size": 87,
+          "remote_sha256": "64915f470ef3869cd9d6b5eb4e4a5dc84a0a05089ac26492de96f0479cafb77f",
+          "warning": "CI-generated asset with the original filename differs; the verified upstream file is preserved under a hash-suffixed name"
+        },
+        {
+          "name": "mavo-v0.1.0-source-archive.tar.gz",
+          "local_path": "/home/user/mavo-mirror-20270101/tag-source/mavo-v0.1.0-source-archive.tar.gz",
+          "bytes": 2142939,
+          "sha256": "afed504f09876bd50a962d32ddad9ecede8262c4185a8dceee8dcff9b6b1a912",
+          "action": "skipped-existing-verified",
+          "remote_id": 979942307,
+          "remote_size": 2142939,
+          "remote_sha256": "afed504f09876bd50a962d32ddad9ecede8262c4185a8dceee8dcff9b6b1a912"
+        },
+        {
+          "name": "UPSTREAM-RELEASE-NOTES.md",
+          "local_path": "/home/user/mavo-mirror-20270101/metadata/release-notes/v0.1.0/UPSTREAM-RELEASE-NOTES.md",
+          "bytes": 66,
+          "sha256": "1ac3e29e752c621e2dfb907ce942a9090fbb60c019005b6516c5b995dff8bc94",
+          "action": "uploaded",
+          "upload_name": "UPSTREAM-RELEASE-NOTES.md",
+          "remote_id": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-31T19:57:13.347000+00:00",
+  "total_runs": 5,
+  "downloaded_or_cached": 5,
+  "failed": [],
+  "files": [
+    {
+      "run_id": 53028281241,
+      "name": "CI",
+      "event": "push",
+      "head_branch": "main",
+      "conclusion": "success",
+      "html_url": "https://github.com/Xihuan520/mavo/actions/runs/53028281241",
+      "path": "/home/user/mavo-mirror-20270101/metadata/target-actions-logs/53028281241.zip",
+      "bytes": 11921,
+      "sha256": "df4853a1ac4a5da412e3cad83f35081fb5bc05e042b2eaffebf938b0e18db1c9",
+      "cached": false,
+      "content_type": "application/zip",
+      "ok": true
+    },
+    {
+      "run_id": 53028119966,
+      "name": "Release",
+      "event": "push",
+      "head_branch": "v0.1.2",
+      "conclusion": "success",
+      "html_url": "https://github.com/Xihuan520/mavo/actions/runs/53028119966",
+      "path": "/home/user/mavo-mirror-20270101/metadata/target-actions-logs/53028119966.zip",
+      "bytes": 13021,
+      "sha256": "836f32a895f5fa77d2fe34c65b7daa6872717f1d0f9d866e46f4894016a94aa2",
+      "cached": false,
+      "content_type": "application/zip",
+      "ok": true
+    },
+    {
+      "run_id": 53028115458,
+      "name": "Release",
+      "event": "push",
+      "head_branch": "v0.1.1",
+      "conclusion": "success",
+      "html_url": "https://github.com/Xihuan520/mavo/actions/runs/53028115458",
+      "path": "/home/user/mavo-mirror-20270101/metadata/target-actions-logs/53028115458.zip",
+      "bytes": 13032,
+      "sha256": "2e39edb25f558301a9847d7342e3b3683d0d942ab25de57543527022664c630a",
+      "cached": false,
+      "content_type": "application/zip",
+      "ok": true
+    },
+    {
+      "run_id": 53028113789,
+      "name": "Release",
+      "event": "push",
+      "head_branch": "v0.1.0",
+      "conclusion": "success",
+      "html_url": "https://github.com/Xihuan520/mavo/actions/runs/53028113789",
+      "path": "/home/user/mavo-mirror-20270101/metadata/target-actions-logs/53028113789.zip",
+      "bytes": 12152,
+      "sha256": "36a4396c44f7317af8ac3f2ee5096160cc155c19a9a07391ca50a5461cfae77c",
+      "cached": false,
+      "content_type": "application/zip",
+      "ok": true
+    },
+    {
+      "run_id": 53028112402,
+      "name": "CI",
+      "event": "push",
+      "head_branch": "main",
+      "conclusion": "cancelled",
+      "html_url": "https://github.com/Xihuan520/mavo/actions/runs/53028112402",
+      "path": "/home/user/mavo-mirror-20270101/metadata/target-actions-logs/53028112402.zip",
+      "bytes": 22,
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+      "cached": false,
+      "content_type": "application/zip",
+      "ok": true
+    }
+  ]
+}

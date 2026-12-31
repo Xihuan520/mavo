@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-31T19:50:36.367230+00:00",
+  "note": "GitHub Actions log downloads attempted after full metadata collection. 410/403 responses are retained verbatim; workflow metadata, run metadata and job metadata remain archived.",
+  "runs": [
+    {
+      "run_id": 29285096975,
+      "http_status": 410,
+      "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:36 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: ADFE:BE3B5:621F91B:9A667C1:6B36B20B\nX-Oauth-Clien"
+    },
+    {
+      "run_id": 29285106796,
+      "http_status": 410,
+      "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:35 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: 9BBE:E4A61:61EEBF2:9A35731:6B36B20B\nX-Oauth-Clien"
+    },
+    {
+      "run_id": 29285294392,
+      "http_status": 410,
+      "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:34 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: 991A:209105:6185C36:99C87D9:6B36B20A\nX-Oauth-Clie"
+    },
+    {
+      "run_id": 29314858183,
+      "http_status": 410,
+      "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:34 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: E5FE:0F0C:18D9154:2780716:6B36B209\nX-Oauth-Client"
+    },
+    {
+      "run_id": 29314859998,
+      "http_status": 410,
+      "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:33 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: D514:D3E0A:6147B42:99955F0:6B36B209\nX-Oauth-Clien"
+    },
+    {
+      "run_id": 29342135728,
+      "http_status": 410,
+      "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:32 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: D618:0F32:557F3F:899C59:6B36B208\nX-Oauth-Client-I"
+    },
+    {
+      "run_id": 29342328129,
+      "http_status": 410,
+      "response_body": "HTTP/1.1 410 Gone\nAccess-Control-Allow-Origin: *\nAccess-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\nContent-Length: 141\nContent-Security-Policy: default-src 'none'\nContent-Type: application/json; charset=utf-8\nDate: Thu, 31 Dec 2026 19:50:31 GMT\nReferrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin\nServer: envoy\nStrict-Transport-Security: max-age=31536000; includeSubdomains; preload\nVary: Accept-Encoding, Accept, X-Requested-With\nX-Accepted-Oauth-Scopes: \nX-Content-Type-Options: nosniff\nX-Frame-Options: deny\nX-Github-Api-Version-Selected: 2022-11-28\nX-Github-Edge-Region: southeastasia\nX-Github-Media-Type: github.v3; format=json\nX-Github-Request-Id: D4FE:2B8673:61AF5C1:99FAACB:6B36B207\nX-Oauth-Clie"
+    }
+  ]
+}
